@@ -1,10 +1,12 @@
 ## Property Context
 
 - Unknown:
-  - Named-style definition in *.sbss
-    ```
-    #invisible: hidden="yes"
-    ```
+  - Application:
+    - Named-style definition in *.sbss
+      ```
+      #invisible: hidden="yes"
+      ```
+  - Lookup sequence: `section.json` -> `common.json`
 
 - Section:
   - Application:
@@ -20,7 +22,7 @@
       ```
       =begin note: font-size=0.8em
       ```
-  - Lookup sequence: `section.json` -> `common.json`
+  - Lookup sequence: ... ? -> `common.json`
   - Unknown property handling: warning
 
 - Block Object:
