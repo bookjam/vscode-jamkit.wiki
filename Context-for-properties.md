@@ -49,5 +49,15 @@
     "font-size":   "#font-size",         // 1, 2, 1.2em
     "filename":    "#image-filename",    // a valid image filename (i.e., exists in ~/Images and etc.)
     "width":       "#length",            // e.g., 5em, 20%, 0.2pw
+
+    "text-decoration": {
+        "value-pattern": "underline|overline|line\-through|side\-dot", // RegExp
+        "suggestions": [
+            "underline",
+            "overline",
+            "line-through",
+            "side-dot"
+        ],
+    }
 }
 ```
