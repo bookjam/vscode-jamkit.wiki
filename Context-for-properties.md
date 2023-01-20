@@ -6,7 +6,7 @@
       ```
       #invisible: hidden="yes"
       ```
-  - Lookup sequence: `section.json` → `common.json`
+  - Lookup sequence: ? → `common.json`
 
 - Section:
   - Application:
@@ -22,7 +22,7 @@
       ```
       =begin note: font-size=0.8em
       ```
-  - Lookup sequence: ... ? → `common.json`
+  - Lookup sequence: `section.json` → `common.json`
   - Unknown property handling: warning
 
 - Block Object:
