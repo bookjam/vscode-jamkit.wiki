@@ -6,7 +6,7 @@
       ```
       #invisible: hidden="yes"
       ```
-  - Lookup sequence: `section.json` -> `common.json`
+  - Lookup sequence: `section.json` → `common.json`
 
 - Section:
   - Application:
@@ -22,7 +22,7 @@
       ```
       =begin note: font-size=0.8em
       ```
-  - Lookup sequence: ... ? -> `common.json`
+  - Lookup sequence: ... ? → `common.json`
   - Unknown property handling: warning
 
 - Block Object:
@@ -30,14 +30,14 @@
      ```
      =object label: ...
      ```
-  - Lookup sequence: `object.lable@block.json` -> `object.label.json` -> `object@block.json` -> `object.json` -> `common.json`
+  - Lookup sequence: `object.lable@block.json` → `object.label.json` → `object@block.json` → `object.json` → `common.json`
 
 - Inline Object
   - Application:
     ```
     =(object label: ...)=
     ```
-   - Lookup sequence: `object.lable@inline.json` -> `object.label.json` -> `object@inline.json` -> `object.json` -> `common.json`
+   - Lookup sequence: `object.lable@inline.json` → `object.label.json` → `object@inline.json` → `object.json` → `common.json`
 
 
 ### Property Definition (json)
