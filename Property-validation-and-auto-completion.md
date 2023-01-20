@@ -57,6 +57,19 @@
             "overline",
             "line-through"
         ],
+    },
+
+    "text-decoration": {
+        "values": [
+            "underline",
+            "overline",
+            "line-through"
+        ],
+        "suggestions": [
+            "underline",
+            "overline",
+            "line-through"
+        ],
     }
 }
 ```
