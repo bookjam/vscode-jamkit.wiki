@@ -40,7 +40,7 @@
    - Lookup sequence: `object.lable@inline.json` -> `object.label.json` -> `object@inline.json` -> `object.json` -> `common.json`
 
 
-### Property Definition
+### Property Definition (json)
 ```json
 {
     "display":     [ "none", "block" ],  // Enumerated values
