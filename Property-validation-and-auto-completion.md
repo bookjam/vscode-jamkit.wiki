@@ -1,13 +1,5 @@
 ### Property Context
 
-- Unknown:
-  - Application:
-    - Named-style definition in *.sbss
-      ```
-      #invisible: hidden="yes"
-      ```
-  - Lookup sequence: ? → `common.json`
-
 - Section:
   - Application:
     - Section path style definition in *.sbss
@@ -23,7 +15,6 @@
       =begin note: font-size=0.8em
       ```
   - Lookup sequence: `section.json` → `common.json`
-  - Unknown property handling: warning
 
 - Block Object:
   - Application:
@@ -38,6 +29,14 @@
     =(object label: ...)=
     ```
    - Lookup sequence: `object.lable@inline.json` → `object.label.json` → `object@inline.json` → `object.json` → `common.json`
+
+- Unknown:
+  - Application:
+    - Named-style definition in *.sbss
+      ```
+      #invisible: hidden="yes"
+      ```
+  - Lookup sequence: Use a combination of all definitions.
 
 
 ### Property Definition (json)
