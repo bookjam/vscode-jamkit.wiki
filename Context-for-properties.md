@@ -51,12 +51,11 @@
     "width":       "#length",            // e.g., 5em, 20%, 0.2pw
 
     "text-decoration": {
-        "value-pattern": "underline|overline|line\-through|side\-dot", // RegExp
+        "value-pattern": "underline|overline|line\\-through", // RegExp
         "suggestions": [
             "underline",
             "overline",
-            "line-through",
-            "side-dot"
+            "line-through"
         ],
     }
 }
