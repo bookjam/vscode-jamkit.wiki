@@ -33,7 +33,7 @@
 - Text:
   - Application:
     ```
-    =[abc:prop=value|text]=
+    =[:ruby="あした"|明日]=
     ```
   - Lookup sequence: `text.json` → `common.json`
 
