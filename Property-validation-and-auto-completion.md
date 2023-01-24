@@ -30,6 +30,13 @@
     ```
    - Lookup sequence: `object.lable@inline.json` → `object.label.json` → `object@inline.json` → `object.json` → `common.json`
 
+- Text:
+  - Application:
+    ```
+    =[abc:prop=value|text]=
+    ```
+  - Lookup sequence: `text.json` → `common.json`
+
 - Unknown:
   - Application:
     - Named-style definition in *.sbss
