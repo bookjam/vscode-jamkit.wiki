@@ -4,7 +4,12 @@ Welcome to the vscode-jamkit wiki!
 
 - SBSS if statement diagnostic
 
-- SBML inlined property list completion
+- SBML inline object property list completion
+  =(object label: text="Hello", line-spacing=1.2em)=
+- SBML inline style property list completion
+  ```
+  =[abc: xyz=123|Hello]=
+  ```
 
 - Property value structure
   ```
