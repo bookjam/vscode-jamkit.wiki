@@ -1,3 +1,20 @@
+### TODO
+
+- Value snippet completion
+  ```
+  "font": {
+    "value-snippet": "${1|bold,normal|} ${2|italic,normal|} #font-size #font-family"
+  }
+  ``` 
+- Custom property value patterns completion & validation
+  - [ ] `#image-filename`
+  - [ ] `#length`
+  - [ ] `#color`
+  - [ ] `#font-size`
+
+- Property prohibition
+  - e.g., `xyz=null`
+
 ### Property Context
 
 - Section:
@@ -21,14 +38,14 @@
      ```
      =object label: ...
      ```
-  - Lookup sequence: `object.lable@block.json` → `object.label.json` → `object@block.json` → `object.json` → `common.json`
+  - Lookup sequence: `objects/label.json` → `object.block.json` → `object.json` → `common.json`
 
 - Inline Object
   - Application:
     ```
     =(object label: ...)=
     ```
-   - Lookup sequence: `object.lable@inline.json` → `object.label.json` → `object@inline.json` → `object.json` → `common.json`
+  - Lookup sequence: `objects/label.json` → `object.inline.json` → `object.json` → `common.json`
 
 - Text:
   - Application:
