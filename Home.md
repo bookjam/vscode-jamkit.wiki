@@ -25,6 +25,8 @@ Welcome to the vscode-jamkit wiki!
   }
   ```
 
+- Variable completion
+
 - Value snippet completion
   ```
   "font": {
