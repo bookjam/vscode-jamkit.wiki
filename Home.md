@@ -6,6 +6,13 @@ Welcome to the vscode-jamkit wiki!
 
 - SBML inlined property list completion
 
+- Property value structure
+  ```
+  "prop": {
+     // lots of things here
+  }
+  ```
+
 - Value snippet completion
   ```
   "font": {
