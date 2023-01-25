@@ -2,6 +2,10 @@ Welcome to the vscode-jamkit wiki!
 
 ### TODO
 
+- Fix the completion stem sorting issue
+
+- Fix partial completion
+
 - SBSS if statement diagnostic
 
 - SBML inline object property list completion
