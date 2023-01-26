@@ -49,30 +49,59 @@
 ### Property Definition (json)
 ```json
 {
-    "display":     [ "none", "block" ],  // Enumerated values
-    "text-color":  "#color",             // #fff, #ee12fe, rgb(128, 0, 12), rgba(12, 34, 56, 0.5)
-    "font-family": null,                 // this property is prohibited. i.e., shows an error if used
-    "filename":    "#image-filename",    // a valid image filename (i.e., exists in ~/Images and etc.)
-    "width":       "#length",            // e.g., 5em, 20%, 0.2pw
+    "display": [                         // Enumerated values
+        "none",
+        "block",
+        "section"
+    ],
+
+    "display": {                         // Same as the above
+        "values": [
+            "none",
+            "block",
+            "section"
+        ]
+    },
+
+    "display": {                         // Same as the above except except
+        "values": [                      // "section" won't show up in the auto-completion.
+            "none",
+            "block",
+            "section"
+        ],
+        "suggestions": [
+            "none",
+            "block"
+        ]
+    },
+
+    "text-color": "#color",             // e.g., "#fff", "#ee12fe", "rgb(128, 0, 12)", "rgba(12, 34, 56, 0.5)"
+
+    "text-color": {                     // Same as the above
+        "value-type": "#color"
+    },
+
+    "text-color": {                     // Same as the above except that it has suggestions.
+        "value-type": "#color",
+        "suggestions": {
+            "#ffffff",
+            "#888888",
+            "#000000"
+        }
+    },
+
+    "font-family": null,                // this property is prohibited. i.e., shows an error if used
+
+    "filename": "#image-filename",      // a valid filename under the image folder(s)
+
+    "width": "#length",                 // e.g., 5em, 20%, 0.2pw
 
     "font-size": {
         "value-pattern": "((\\d+)?\\.)?\\d+(em)?"
     },
-    "text-decoration": {
-        "value-pattern": "underline|overline|line\\-through(\\s+(underline|overline|line\\-through))*", // RegExp
-        "suggestions": [
-            "underline",
-            "overline",
-            "line-through"
-        ],
-    },
 
     "text-decoration": {
-        "values": [
-            "underline",
-            "overline",
-            "line-through"
-        ],
+        "value-pattern": "underline|overline|line\\-through(\\s+(underline|overline|line\\-through))*",
         "suggestions": [
             "underline",
             "overline",
