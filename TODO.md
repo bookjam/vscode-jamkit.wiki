@@ -14,7 +14,7 @@
   =[abc: xyz=123|Hello]=
   ```
 
-- ~Property value structure~
+- ~Property value specification~
   ```
   "prop": {
      // lots of things here
