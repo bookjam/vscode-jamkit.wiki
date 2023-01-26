@@ -87,13 +87,13 @@ The JSON file should contain a JSON object of a property name and a value specif
 #### Examples
 ```json
 {
-    "display": [                         // Enumerated values
+    "display": [                     // Enumerated values
         "none",
         "block",
         "section"
     ],
 
-    "display": {                         // Same as the above
+    "display": {                     // Same as the above
         "values": [
             "none",
             "block",
@@ -101,8 +101,8 @@ The JSON file should contain a JSON object of a property name and a value specif
         ]
     },
 
-    "display": {                         // Same as the above except except
-        "values": [                      // "section" won't show up in the auto-completion.
+    "display": {                     // Same as the above except except
+        "values": [                  // "section" won't show up in the auto-completion.
             "none",
             "block",
             "section"
@@ -113,13 +113,13 @@ The JSON file should contain a JSON object of a property name and a value specif
         ]
     },
 
-    "text-color": "#color",             // e.g., "#fff", "#ee12fe", "rgb(128, 0, 12)", "rgba(12, 34, 56, 0.5)"
+    "text-color": "#color",         // e.g., "#fff", "#ee12fe", "rgb(128, 0, 12)", "rgba(12, 34, 56, 0.5)"
 
-    "text-color": {                     // Same as the above
+    "text-color": {                 // Same as the above
         "value-category": "#color"
     },
 
-    "text-color": {                     // Same as the above except that it has suggestions.
+    "text-color": {                 // Same as the above except that it has suggestions.
         "value-category": "#color",
         "suggestions": {
             "#ffffff",
@@ -128,11 +128,11 @@ The JSON file should contain a JSON object of a property name and a value specif
         }
     },
 
-    "font-family": null,                // this property is prohibited. i.e., shows an error if used
+    "font-family": null,            // this property is prohibited. i.e., shows an error if used
 
-    "filename": "#image-filename",      // A valid filename under the image folder(s)
+    "filename": "#image-filename",  // A valid filename under the image folder(s)
 
-    "width": "#length",                 // e.g., 5em, 20%, 0.2pw
+    "width": "#length",             // e.g., 5em, 20%, 0.2pw
 
     "font-size": {
         "value-pattern": "((\\d+)?\\.)?\\d+(em)?"
