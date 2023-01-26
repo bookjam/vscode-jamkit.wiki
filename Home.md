@@ -25,7 +25,7 @@ Welcome to the vscode-jamkit wiki!
   }
   ```
 
-- Variable completion
+- Variable completion/validation
 
 - Value snippet completion
   ```
