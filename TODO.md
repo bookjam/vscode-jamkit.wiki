@@ -1,6 +1,6 @@
-- Fix the completion stem sorting issue
+- ~Fix the partial completion issue~
 
-- Fix partial completion
+- Fix the completion item sorting issue
 
 - SBSS if statement diagnostic
 
