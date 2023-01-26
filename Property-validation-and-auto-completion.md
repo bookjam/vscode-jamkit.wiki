@@ -21,21 +21,21 @@
      ```
      =object label: ...
      ```
-  - Lookup sequence: `objects/label.json` → `object.block.json` → `object.json` → `common.json`
+  - Lookup sequence: `objects/label.json` → `core.object.block.json` → `core.object.json` → `core.common.json`
 
 - Inline Object
   - Application:
     ```
     =(object label: ...)=
     ```
-  - Lookup sequence: `objects/label.json` → `object.inline.json` → `object.json` → `common.json`
+  - Lookup sequence: `objects/label.json` → `core.object.inline.json` → `core.object.json` → `core.common.json`
 
 - Text:
   - Application:
     ```
     =[:ruby="あした"|明日]=
     ```
-  - Lookup sequence: `text.json` → `common.json`
+  - Lookup sequence: `core.text.json` → `core.common.json`
 
 - Unknown:
   - Application:
