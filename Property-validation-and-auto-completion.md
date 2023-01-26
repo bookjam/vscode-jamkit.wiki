@@ -46,7 +46,45 @@
   - Lookup sequence: Use a combination of all definitions.
 
 
-### Property Definition (json)
+### Property Definition File (json)
+
+#### Basic Format
+
+The JSON file should contain a JSON object of a property name and a value specification pair.
+```json
+{
+    "property-name": {
+        "values": [
+            "default-value",
+            "other-value-1",
+            "other-value-2"
+        ],
+        "suggestions": [
+            "other-value-1",
+            "other-value-2"
+        ],
+        "value-category": "#category-name",
+        "value-pattern": "regexp"
+    },
+    ...
+}
+```
+
+- `"values"` lists possible values. Used when verifying a property value's correctness. a.k.a. value validation.
+   Also, these values can be used for the auto-completion if `"suggestions"` is missing.
+- `"suggestions"` lists values to be visible in the auto-completion suggestion.
+- `"value-category"` specifies a category such as `#image-filename`. This can be used for value validation and auto-completion suggestion.
+- `"value-pattern"` is used for value validation.
+- All the above items are orthogonal. i.e., All can co-exist with all others.
+- All the above items are optional. i.e., This is valid.
+  ```json
+  {
+       "property-name": {}
+  }
+  ```
+  In this case, all values are considered to be correct. Also, no auto-completion. This is useful when defining a property with no particular value format.
+
+#### Examples
 ```json
 {
     "display": [                         // Enumerated values
