@@ -14,12 +14,20 @@
   =[abc: xyz=123|Hello]=
   ```
 
-- Property value structure
+- ~Property value structure~
   ```
   "prop": {
      // lots of things here
   }
   ```
+
+- Custom property value category completion & validation
+  - [ ] `#image-filename`
+  - [ ] `#audio-filename`
+  - [ ] `#video-filename`
+  - [ ] `#length`
+  - [ ] `#color`
+  - [ ] `#font-size`
 
 - Variable completion/validation
 
@@ -29,13 +37,6 @@
     "value-snippet": "${1|bold,normal|} ${2|italic,normal|} #font-size #font-family"
   }
   ``` 
-- Custom property value patterns completion & validation
-  - [ ] `#image-filename`
-  - [ ] `#audio-filename`
-  - [ ] `#video-filename`
-  - [ ] `#length`
-  - [ ] `#color`
-  - [ ] `#font-size`
 
 - Property prohibition
   - e.g., `xyz=null`
