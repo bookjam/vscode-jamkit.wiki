@@ -40,3 +40,10 @@
 
 - Property prohibition
   - e.g., `xyz=null`
+
+- Diagnostics - import file check - exists?, is sbss?, ...
+
+- Code Actions
+   - All possible fixes for diagnostics
+
+- Additional syntax highlighting via extension
