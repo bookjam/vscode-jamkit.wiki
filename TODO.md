@@ -2,16 +2,9 @@
 
 - Fix the completion item sorting issue
 
-- SBSS if statement diagnostic
-
 - SBML inline object property list completion
   ```
   =(object label: text="Hello", line-spacing=1.2em)=
-  ```
-
-- SBML inline style property list completion
-  ```
-  =[abc: xyz=123|Hello]=
   ```
 
 - ~Property value specification~
@@ -21,7 +14,7 @@
   }
   ```
 
-- Custom property value category completion & validation
+- Value category completion & validation
   - [ ] `#image-filename`
   - [ ] `#audio-filename`
   - [ ] `#video-filename`
@@ -30,6 +23,13 @@
   - [ ] `#font-size`
 
 - Variable completion/validation
+
+- SBSS if statement diagnostic
+
+- SBML inline style property list completion
+  ```
+  =[abc: xyz=123|Hello]=
+  ```
 
 - Value snippet completion
   ```
