@@ -59,7 +59,7 @@
         "value-pattern": "((\\d+)?\\.)?\\d+(em)?"
     },
     "text-decoration": {
-        "value-pattern": "underline|overline|line\\-through", // RegExp
+        "value-pattern": "underline|overline|line\\-through(\\s+(underline|overline|line\\-through))*", // RegExp
         "suggestions": [
             "underline",
             "overline",
