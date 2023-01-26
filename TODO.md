@@ -31,6 +31,8 @@
   ``` 
 - Custom property value patterns completion & validation
   - [ ] `#image-filename`
+  - [ ] `#audio-filename`
+  - [ ] `#video-filename`
   - [ ] `#length`
   - [ ] `#color`
   - [ ] `#font-size`
