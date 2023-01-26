@@ -130,7 +130,11 @@ The JSON file should contain a JSON object of a property name and a value specif
 
     "font-family": null,                // this property is prohibited. i.e., shows an error if used
 
-    "filename": "#image-filename",      // a valid filename under the image folder(s)
+    "filename": "#image-filename",      // A valid filename under the image folder(s)
+
+    "filename": {                       // Same as the above
+        "value-category": "#image-filename",
+    },
 
     "width": "#length",                 // e.g., 5em, 20%, 0.2pw
 
