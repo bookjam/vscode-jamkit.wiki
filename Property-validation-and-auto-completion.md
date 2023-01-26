@@ -52,10 +52,12 @@
     "display":     [ "none", "block" ],  // Enumerated values
     "text-color":  "#color",             // #fff, #ee12fe, rgb(128, 0, 12), rgba(12, 34, 56, 0.5)
     "font-family": null,                 // this property is prohibited. i.e., shows an error if used
-    "font-size":   "#font-size",         // 1, 2, 1.2em
     "filename":    "#image-filename",    // a valid image filename (i.e., exists in ~/Images and etc.)
     "width":       "#length",            // e.g., 5em, 20%, 0.2pw
 
+    "font-size": {
+        "value-pattern": "((\d+)?\.)?\d+(em)?"
+    },
     "text-decoration": {
         "value-pattern": "underline|overline|line\\-through", // RegExp
         "suggestions": [
