@@ -56,7 +56,7 @@
     "width":       "#length",            // e.g., 5em, 20%, 0.2pw
 
     "font-size": {
-        "value-pattern": "((\d+)?\.)?\d+(em)?"
+        "value-pattern": "((\\d+)?\.)?\\d+(em)?"
     },
     "text-decoration": {
         "value-pattern": "underline|overline|line\\-through", // RegExp
