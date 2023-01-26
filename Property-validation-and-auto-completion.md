@@ -116,11 +116,11 @@ The JSON file should contain a JSON object of a property name and a value specif
     "text-color": "#color",             // e.g., "#fff", "#ee12fe", "rgb(128, 0, 12)", "rgba(12, 34, 56, 0.5)"
 
     "text-color": {                     // Same as the above
-        "value-type": "#color"
+        "value-category": "#color"
     },
 
     "text-color": {                     // Same as the above except that it has suggestions.
-        "value-type": "#color",
+        "value-category": "#color",
         "suggestions": {
             "#ffffff",
             "#888888",
@@ -131,10 +131,6 @@ The JSON file should contain a JSON object of a property name and a value specif
     "font-family": null,                // this property is prohibited. i.e., shows an error if used
 
     "filename": "#image-filename",      // A valid filename under the image folder(s)
-
-    "filename": {                       // Same as the above
-        "value-category": "#image-filename",
-    },
 
     "width": "#length",                 // e.g., 5em, 20%, 0.2pw
 
