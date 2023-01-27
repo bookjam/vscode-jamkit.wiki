@@ -6,6 +6,8 @@
   
 - Fix the completion item sorting issue
 
+- Inline object/image completion
+
 - ~SBML inline object property list completion~
   ```
   =(object label: text="Hello", line-spacing=1.2em)=
