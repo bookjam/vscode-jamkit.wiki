@@ -1,6 +1,6 @@
 - ~Fix the partial completion issue~
 
-- Fix inline object syntax highlight issue
+- ~Fix inline object syntax highlight issue~
   
   <img width="790" alt="Screen Shot 2023-01-27 at 2 00 54 am" src="https://user-images.githubusercontent.com/1925108/214870242-349e125f-4a1e-4267-9124-03155452de94.png">
   
