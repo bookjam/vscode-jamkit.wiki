@@ -4,9 +4,9 @@
   
   <img width="790" alt="Screen Shot 2023-01-27 at 2 00 54 am" src="https://user-images.githubusercontent.com/1925108/214870242-349e125f-4a1e-4267-9124-03155452de94.png">
   
-- Fix the completion item sorting issue
+- ~Fix the completion item sorting issue~
 
-- Inline object/image completion
+- ~Inline object/image completion~
 
 - ~SBML inline object property list completion~
   ```
