@@ -1,3 +1,7 @@
+- `@import` in json
+
+- object type validation
+
 - ~Fix the partial completion issue~
 
 - ~Fix inline object syntax highlight issue~
