@@ -1,3 +1,11 @@
+- Value category completion & validation
+  - [ ] `#image-filename`
+  - [ ] `#audio-filename`
+  - [ ] `#video-filename`
+  - [ ] `#length`
+  - [ ] `#color`
+  - [ ] `#font-size`
+
 - `@import` in json
 
 - object type validation
@@ -23,14 +31,6 @@
      // lots of things here
   }
   ```
-
-- Value category completion & validation
-  - [ ] `#image-filename`
-  - [ ] `#audio-filename`
-  - [ ] `#video-filename`
-  - [ ] `#length`
-  - [ ] `#color`
-  - [ ] `#font-size`
 
 - Variable completion/validation
 
