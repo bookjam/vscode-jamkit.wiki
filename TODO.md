@@ -10,6 +10,8 @@
 
 - object type validation
 
+- image name validate in `=image` & `=(image`
+
 - ~Fix the partial completion issue~
 
 - ~Fix inline object syntax highlight issue~
