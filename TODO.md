@@ -8,9 +8,9 @@
 
 - `@import` in json
 
-- object type validation
+- ~object type validation~
 
-- image name validate in `=image` & `=(image`
+- ~image name validation in `=image` & `=(image`~
 
 - ~Fix the partial completion issue~
 
