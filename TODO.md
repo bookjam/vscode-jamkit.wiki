@@ -6,6 +6,8 @@
   - [ ] `#color`
   - [ ] `#font-size`
 
+- Specify error message in JSON
+
 - `@import` in json
 
 - ~object type validation~
