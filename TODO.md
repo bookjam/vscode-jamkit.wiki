@@ -8,7 +8,7 @@
 
 - Specify error message in JSON
 
-- `@import` in json
+- ~`@import` in json~
 
 - ~object type validation~
 
