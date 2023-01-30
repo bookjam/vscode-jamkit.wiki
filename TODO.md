@@ -1,5 +1,5 @@
 - Value category completion & validation
-  - [ ] `#image-filename`
+  - [x] `#image-filename`
   - [ ] `#audio-filename`
   - [ ] `#video-filename`
   - [ ] `#length`
