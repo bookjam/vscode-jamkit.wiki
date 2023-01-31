@@ -6,6 +6,8 @@
   - [ ] `#color`
   - [ ] `#font-size`
 
+- Do not suggest property names that already appeared.
+
 - Expression validation in #length value category
 
 - Specify error message in JSON
