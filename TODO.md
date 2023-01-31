@@ -6,6 +6,8 @@
   - [ ] `#color`
   - [ ] `#font-size`
 
+- Expression validation in #length value category
+
 - Specify error message in JSON
 
 - Value snippet completion for "short-cut" attributes: `font`, `margin`, ...
