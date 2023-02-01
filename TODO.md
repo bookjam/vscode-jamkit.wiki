@@ -3,7 +3,7 @@
   - [ ] `#audio-filename`
   - [ ] `#video-filename`
   - [ ] `#length`
-  - [ ] `#color`
+  - [x] `#color`
   - [ ] `#font-size`
 
 - Do not suggest property names that already appeared.
