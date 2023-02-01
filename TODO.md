@@ -19,6 +19,11 @@
   }
   ``` 
 
+- Code navigation
+  - [ ] Variable definition
+  - [ ] Open imported file in SBML
+  - [ ] Open imported file in SBSS
+
 - ~`@import` in json~
 
 - ~object type validation~
