@@ -8,6 +8,10 @@
   - [x] `#color`
   - [ ] ~`#font-size`~
 
+- ~Variable completion~
+
+- Variable validation
+
 - Do not suggest property names that already appeared.
 
 - Expression validation in `#length` value category
@@ -53,8 +57,6 @@
      // lots of things here
   }
   ```
-
-- Variable completion/validation
 
 - SBSS if statement diagnostic
 
