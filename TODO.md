@@ -1,7 +1,7 @@
 - Value category completion & validation
   - [x] `#image-filename`
-  - [ ] `#audio-filename`
-  - [ ] `#video-filename`
+  - [x] `#audio-filename`
+  - [x] `#video-filename`
   - [ ] `#length`
   - [x] `#color`
   - [ ] `#font-size`
