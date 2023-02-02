@@ -6,7 +6,7 @@
   - [x] `#video-filename`
   - [ ] `#length`
   - [x] `#color`
-  - [ ] `#font-size`
+  - [ ] ~`#font-size`~
 
 - Do not suggest property names that already appeared.
 
