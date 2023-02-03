@@ -1,4 +1,4 @@
-- *.bon syntax coloring
+- ~*.bon syntax coloring~
 
 - Value category completion & validation
   - [x] `#image-filename`
