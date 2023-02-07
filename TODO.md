@@ -5,6 +5,7 @@
   - [x] `#audio-filename`
   - [x] `#video-filename`
   - [ ] `#length`
+  - [ ] `#simple-length` - for the "compound" properties such as `margin`, `padding`, `border-width`, and etc.
   - [x] `#color`
   - [ ] ~`#font-size`~
 
