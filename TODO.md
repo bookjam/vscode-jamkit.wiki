@@ -9,6 +9,7 @@
   - [x] `#color`
   - [ ] `#4-sided-color` - for `border-color`
   - [ ] ~`#font-size`~
+  - [ ] `#function-name`
 
 - ~Variable completion~
 
