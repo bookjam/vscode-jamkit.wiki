@@ -4,9 +4,10 @@
   - [x] `#image-filename`
   - [x] `#audio-filename`
   - [x] `#video-filename`
-  - [ ] `#length`
-  - [ ] `#simple-length` - for the "compound" properties such as `margin`, `padding`, `border-width`, and etc.
+  - [x] `#length`
+  - [x] `#4-sided-length`
   - [x] `#color`
+  - [ ] `#4-sided-color` - for `border-color`
   - [ ] ~`#font-size`~
 
 - ~Variable completion~
