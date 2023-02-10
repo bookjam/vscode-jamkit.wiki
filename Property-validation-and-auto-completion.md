@@ -132,6 +132,8 @@ The JSON file should contain a JSON object of a property name and a value specif
 
     "filename": "#image-filename",  // A valid filename under the image folder(s)
 
+    "filename": "#json-filename",  // A valid filename under the texts folder(s)
+
     "width": "#length",             // e.g., 5em, 20%, 0.2pw
 
     "font-size": {
