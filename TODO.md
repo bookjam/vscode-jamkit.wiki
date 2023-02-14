@@ -19,11 +19,11 @@
 
 - Do not suggest property names that already appeared.
 
-- Expression validation in `#length` value category
+- ~Expression validation in `#length` value category~
 
 - Specify error message in JSON
 
-- Value snippet completion for "short-cut" attributes: `font`, `margin`, ...
+- ~Value snippet completion for "short-cut" attributes: `font`, `margin`, ...~
   ```
   "font": {
     "value-snippet": "${1|bold,normal|} ${2|italic,normal|} #font-size #font-family"
