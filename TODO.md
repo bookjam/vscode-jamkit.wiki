@@ -8,8 +8,10 @@
   - [x] `#4-sided-length`
   - [x] `#color`
   - [ ] `#4-sided-color` - for `border-color`
-  - [ ] ~`#font-size`~
-  - [ ] `#function`
+  - [x] `#font-size`
+  - [x] `#font`
+  - [x] `#font-family`
+  - [x] `#function`
 
 - ~Variable completion~
 
